@@ -31,6 +31,7 @@ const COUNTRIES = [
   "France",
   "Japan",
   "Australia",
+  "Bangladesh"
 ];
 
 export default function Checkout() {
